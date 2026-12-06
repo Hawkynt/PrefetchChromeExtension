@@ -2,10 +2,11 @@ name: CI
 
 on:
   push:
-    branches: [main, master]
+    branches-ignore: [main, merge-train]
   pull_request:
     branches: [main, master]
   workflow_call: {}
+  workflow_dispatch: {}
 
 jobs:
   lint:

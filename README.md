@@ -19,6 +19,8 @@
 
 > A browser extension that speeds up everyday browsing by intelligently prefetching the pages, scripts and assets you are likely to open next — reducing latency without wasting bandwidth on links you'll never click.
 
+![PrefetchChromeExtension](docs/hero.svg)
+
 ## 🧭 Vision
 
 Browsers already know how to fetch a page before you ask for it; what they lack is judgement about
